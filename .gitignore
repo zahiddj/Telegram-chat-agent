@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pythonlibs/
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Data files
+*.json
+!.gitkeep
+*.log
+*.txt
+
+# Session files (CRITICAL: Never commit - grants full account access!)
+*.session
+*.session-journal
+crypto_session.session
+
+# Event images
+event_images/*
+!event_images/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.replit
+replit.nix
+
+# Flask
+instance/
+.webassets-cache

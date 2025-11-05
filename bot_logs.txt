@@ -1,0 +1,4 @@
+[2025-10-11 17:35:43] ❌ Missing Telegram credentials. Please set environment variables.
+[2025-10-11 17:37:53] ❌ Missing Telegram credentials. Please set environment variables.
+[2025-10-15 21:12:05] ❌ Missing Telegram credentials. Please set environment variables.
+[2025-11-05 18:35:03] ❌ Missing Telegram credentials. Please set environment variables.
